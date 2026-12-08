@@ -15,8 +15,8 @@ function PixCta({ label }: { label: string }) {
   return (
     <div className="mt-4 sm:mt-6">
       <p className="font-display text-[11px] font-semibold tracking-[0.22em] text-paper/55 uppercase">Chave Pix</p>
-      <p className="mt-1 truncate font-mono text-sm text-paper" title={ministry.pix.key}>
-        {ministry.pix.key}
+      <p className="mt-1 truncate font-mono text-sm text-paper" title={ministry.pix.display}>
+        {ministry.pix.display}
       </p>
       <p className="text-xs text-sand">{ministry.pix.holder}</p>
       <ActionButton onClick={() => void copy(ministry.pix.key)} className="mt-4 w-full" aria-live="polite">
@@ -32,7 +32,7 @@ function ParticipationCta({ item }: { item: Participation }) {
 
   return (
     <LinkButton
-      href={whatsappLink(item.whatsappMessage)}
+      href={item.href ?? whatsappLink(item.whatsappMessage)}
       target="_blank"
       rel="noopener noreferrer"
       variant="outline"
