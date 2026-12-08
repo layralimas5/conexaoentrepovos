@@ -15,8 +15,6 @@ export const ministry = {
   whatsapp: '5527995280481',
   /** Chave Pix (celular). `key` é o que vai pra área de transferência, `display` o que aparece na tela. */
   pix: { key: '+5527995280481', display: '(27) 99528-0481', holder: 'Kamilly Guimarães Patrocínio' },
-  /** Convite do grupo de WhatsApp da rede de oração. */
-  prayerNetworkUrl: 'https://chat.whatsapp.com/ENP0s1t0QCHdlYanvms2e?s=cl&p=i&iam=2',
   url: 'https://conexaoentreospovos.com.br',
 } as const
 
@@ -309,7 +307,8 @@ export const participationGroups: readonly ParticipationGroup[] = [
         text: 'Interceder pelos povos, comunidades, vocacionados e processos de plantação.',
         ctaLabel: 'Entrar na rede de oração',
         kind: 'whatsapp',
-        href: ministry.prayerNetworkUrl,
+        // PENDENTE: trocar por `href` com o convite do grupo quando a Kamilly mandar um link válido.
+        whatsappMessage: 'Olá, Kamilly! Quero entrar na rede de oração do Conexão Entre os Povos.',
       },
       {
         id: 'contribuir',
